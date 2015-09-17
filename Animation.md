@@ -26,8 +26,8 @@ This method allows you to animate one or more numeric properties from their curr
 
 *count* defines how many times the animation should tween between the starting and ending point.  A special constant, scene.FOREVER conveys that the animation should not end.  In this case the promise associated with this animation will resolve immediately.
 
-##Return
-animateTo({props, interpolation, animationType,  count) returns a promise that will be fulfilled with when the animation completes or will be rejected if the animation is cancelled.  if a count of scene.FOREVER is specified the promise will be fulfilled immediately.  Otherwise it will be fulfilled after count iterations of the animation.
+##Returns
+Returns a promise that will be fulfilled when the animation completes or will be rejected if the animation is cancelled.  If a count of scene.FOREVER is specified, the promise will be fulfilled immediately.  Otherwise, it will be fulfilled after count iterations of the animation have completed.
 
 ##Notes
 If multiple properties are animated within a single animateTo call and if the animation for any one of those properties is cancelled then the animation for all properties specified in the single animateTo call are cancelled.  Other animations (different animateTo invocation) on the same object will not be affected.
