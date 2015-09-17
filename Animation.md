@@ -1,8 +1,4 @@
-#Animation Support
-
-
-
-animateTo(props,timeInSeconds,interpolation,options,count)
+__animateTo(props,timeInSeconds,interpolation,options,count)__
 
 ##Description
 This method allows you to animate one or more numeric properties from their current values to a corresponding set of animation target values over a specified amount of time.  
@@ -26,7 +22,7 @@ This method allows you to animate one or more numeric properties from their curr
 | scene.EASEINELASTIC   | TBD                                                         |
 | scene.EASEOUTELASTIC  | TBD                                                         |
 	
-*options* can be one of scene.LOOP or scene.OSCILLATE and defines whether the animation should start over from the beginning when the animation targets have been reached or whether it should "rewind" from the ending animation targets to the property values when then animation first commenced.
+*options* can be one of scene.LOOP or scene.OSCILLATE and defines whether the animation should start over from the beginning when the animation targets have been reached or whether it should "rewind" from the ending animation targets to the property values when then animation first commenced.  In addition the constant, scene.FASTFORWARD can be or'ed with this parameter.  If this is specified then any previously running animateTo call that is cancelled by this new invocation will fast-forward to the animation targets specified in the previous animateTo call before starting this new animateTo animation.
 
 *count* defines how many times the animation should tween between the starting and ending point.  A special constant, scene.FOREVER conveys that the animation should not end.  In this case the promise associated with this animation will resolve immediately.
 
@@ -34,9 +30,6 @@ This method allows you to animate one or more numeric properties from their curr
 animateTo({props, interpolation, animationType,  count) returns a promise that will be fulfilled with when the animation completes or will be rejected if the animation is cancelled.  if a count of scene.FOREVER is specified the promise will be fulfilled immediately.  Otherwise it will be fulfilled after count iterations of the animation.
 
 ##Notes
-
-The animateTo function can tween multiple properties at the same time.  All of the properties are animated in unison and if one or more of the property animations are cancelled then the animations for all properties specified in the call will also be cancelled.  
-
 If multiple properties are animated within a single animateTo call and if the animation for any one of those properties is cancelled then the animation for all properties specified in the single animateTo call are cancelled.  Other animations (different animateTo invocation) on the same object will not be affected.
 
 A property animation can also be cancelled implicitly by setting one of the object's animating properties to a value.  If the animation is cancelled in this way, none of the animating properties associated with the animateTo call will fast forward.
