@@ -3,7 +3,7 @@ __animateTo(props,timeInSeconds,interpolation,options,count)__
 ##Description
 This method allows you to animate one or more numeric properties from their current values to a corresponding set of animation target values over a specified amount of time.  
 
-##Parameters
+###Parameters
 *props* defines a set of properties on that target object along with target animation targets to tween the properties to.
 
 *timeInSeconds* defines the amount of time it should take to tween the current values of the specified properties to their specified target values.
@@ -26,7 +26,7 @@ This method allows you to animate one or more numeric properties from their curr
 
 *count* defines how many times the animation should tween between the starting and ending point.  A special constant, scene.FOREVER conveys that the animation should not end.  In this case the promise associated with this animation will resolve immediately.
 
-##Returns
+###Returns
 Returns a promise that will be fulfilled when the animation completes or will be rejected if the animation is cancelled.  If a count of scene.FOREVER is specified, the promise will be fulfilled immediately.  Otherwise, it will be fulfilled after count iterations of the animation have completed.
 
 ##Notes
