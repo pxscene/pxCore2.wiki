@@ -22,7 +22,7 @@ This method allows you to animate one or more numeric properties from their curr
 | scene.EASEINELASTIC   | TBD                                                         |
 | scene.EASEOUTELASTIC  | TBD                                                         |
 	
-*options* can be one of scene.LOOP or scene.OSCILLATE and defines whether the animation should start over from the beginning when the animation targets have been reached or whether it should "rewind" from the ending animation targets to the property values when then animation first commenced.  In addition the constant, scene.FASTFORWARD can be or'ed with this parameter.  If this is specified then any previously running animateTo call that is cancelled by this new invocation will fast-forward to the animation targets specified in the previous animateTo call before starting this new animateTo animation.
+*options* can be one of scene.LOOP or scene.OSCILLATE and defines whether the animation should start over from the beginning when the animation targets have been reached or whether it should "rewind" from the ending animation targets back to the property values of the object when then animation first commenced.  In addition the constant, scene.FASTFORWARD can be bitwise or'ed with this parameter.  If this is specified then any previously running animateTo call that is cancelled by this new invocation will fast-forward to the animation targets specified in the previous animateTo call before starting this new animateTo animation.
 
 *count* defines how many times the animation should tween between the starting and ending point.  A special constant, scene.FOREVER conveys that the animation should not end.  In this case the promise associated with this animation will resolve immediately.
 
