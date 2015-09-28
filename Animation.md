@@ -32,7 +32,7 @@ Returns a promise that will be fulfilled when the animation completes or will be
 ##Notes
 If multiple properties are animated within a single animateTo call and if the animation for any one of those properties is cancelled then the animation for all properties specified in the single animateTo call are cancelled.  Other animations (different animateTo invocation) on the same object will not be affected.
 
-A property animation can also be cancelled implicitly by setting one of the object's animating properties to a value.  If the animation is cancelled in this way, none of the animating properties associated with the animateTo call will fast forward.
+A property animation can also be cancelled implicitly by setting one of the object's animating properties to a value.  If the animation is cancelled in this way, none of the animating properties associated with the animateTo call will fast forward. **_[Connie 9/28/2015] Does this mean the properties are reset to their starting values, or are left as their values at the point of cancelation?_**
 
 ##Changes 09/17/2015
 - [ ] Addition of the count parameter
