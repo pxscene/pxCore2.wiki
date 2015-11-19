@@ -44,3 +44,6 @@ A property animation can also be cancelled implicitly by setting one of the obje
 - [ ] If animateTo runs forever, the corresponding promise is resolved immediately.
 - [ ] Added a scene.FASTFORWARD flag that can be or'ed with the animationType value.
 - [ ] If multiple properties are animated within a single animateTo call and if the animation for any one of those properties is cancelled then the animation for all properties specified in the single animateTo call are cancelled.  Other animations on the same object should not be affected.
+
+Comments:
+- rewind bit for resetting animated properties to beginning when that animation is cancelled.
