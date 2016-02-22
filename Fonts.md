@@ -1,6 +1,6 @@
 # Font
 
-scene.getFont(fontUrl) will return a **Font** object.
+scene.create({t:"fontResource",url:fontUrl}) will return a **Font** object.
 
 The **Font** object supports two functions:
 
@@ -15,4 +15,4 @@ Returns information about the font face (font and size).  It does not convey inf
 
 **measureText(_pixelSize, stringToMeasure_)** 
 
-Use this to get information about the bounds of the passed in _stringToMeasure_. Returns a pxObject whose h and w properties reflect the height and width of the text at the selected pixelSize.
+Use this to get information about the bounds of the passed in _stringToMeasure_. Returns a pxObject whose h and w properties reflect the height and width of the text at the selected pixelSize. Note that this does not take into account any wordWrap setting that might be on a textBox object displaying this text.  Use textBox.measureText in that case for full accuracy.
